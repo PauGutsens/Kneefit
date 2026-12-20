@@ -1,0 +1,10 @@
+{
+    "name": "KneeFit.Baseball",
+    "rootNamespace": "KneeFit.Baseball",
+    "references": [
+        "KneeFit.Core",
+        "Oculus.Interaction",
+        "Oculus.VR"
+    ],
+    "autoReferenced": true
+}

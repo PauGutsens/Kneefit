@@ -1,0 +1,9 @@
+{
+    "name": "KneeFit.Core",
+    "rootNamespace": "KneeFit.Core",
+    "references": [
+        "Oculus.Interaction",
+        "Unity.TextMeshPro"
+    ],
+    "autoReferenced": true
+}
